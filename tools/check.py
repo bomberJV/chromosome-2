@@ -91,7 +91,7 @@ function element(text='',attrs={}) {
 }
 const ids=Object.fromEntries(Object.entries(p.nodes).map(([id,n])=>[id,element(n.text,n.attrs)])),filters=p.filters.map(a=>element(a['data-mode'],a)),positions=p.positions.map(s=>element(s)),filterGroup=element();
 const document={getElementById:id=>{assert.ok(ids[id],`Missing element ${id}`);return ids[id];},querySelectorAll:selector=>{
- if(selector==='[data-mode]')return filters;
+ if(selector==='.filters button[data-mode]')return filters;
  if(selector==='.motif-box .position')return positions;
  if(selector==='.primary,.filters')return [ids.flip,filterGroup];
  throw Error(`Unexpected selector ${selector}`);

@@ -30,7 +30,7 @@ function renderFlip(animate=false){if(!selectedLeft||!selectedRight){$('flip').d
 function selectMotifs(){const l=current.junction.bases.slice(0,cut),r=current.junction.bases.slice(cut);selectedLeft=matches(l).filter(m=>m[0]==='TTAGGG').at(-1);selectedRight=matches(r).find(m=>m[0]==='CCCTAA');if(selectedLeft&&selectedRight){document.querySelectorAll('.motif-box .position')[0].textContent=`${fmt(current.junction.start+selectedLeft.index+1)}–${fmt(current.junction.start+selectedLeft.index+6)}`;document.querySelectorAll('.motif-box .position')[1].textContent=`${fmt(current.junction.start+cut+selectedRight.index+1)}–${fmt(current.junction.start+cut+selectedRight.index+6)}`;}flipped=false;renderFlip()}
 selectMotifs();
 $('flip').addEventListener('click',()=>{flipped=!flipped;renderFlip(true)});
-const buttons=[...document.querySelectorAll('[data-mode]')];
+const buttons=[...document.querySelectorAll('.filters button[data-mode]')];
 buttons.forEach(b=>b.addEventListener('click',()=>{
   buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
   const root=$('evidence-grid');
