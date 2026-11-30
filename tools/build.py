@@ -70,7 +70,7 @@ def render():
         'DOWNLOAD_DATA': 'data:application/json;base64,'+base64.b64encode(raw).decode(),
         'SNAPSHOT': raw.decode().replace('</','<\\/'),
     }
-    template = (HERE/'chromosome.template.html').read_text()
+    template = (HERE/'chromosome.template.html').read_text(encoding='utf-8')
     html = re.sub(r'\{\{([A-Z_]+)\}\}',lambda match:fields[match[1]],template)
     assert '{{' not in html
     return html
@@ -79,5 +79,5 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--output',type=Path,default=ROOT/'index.html')
     args = parser.parse_args()
-    args.output.write_text(render(),encoding='utf-8')
+    args.output.write_bytes(render().encode('utf-8'))
     print(args.output)

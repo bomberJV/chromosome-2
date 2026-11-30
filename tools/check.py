@@ -51,7 +51,7 @@ class Document(HTMLParser):
 def check(path):
     raw = DATA.read_bytes()
     data = json.loads(raw)
-    html = path.read_text()
+    html = path.read_text(encoding='utf-8')
     assert html == render(), 'Preview differs from reproducible build'
     doc = Document(html)
     assert json.loads(doc.ids['snapshot'].text) == data
