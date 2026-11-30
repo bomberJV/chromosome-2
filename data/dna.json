@@ -1,0 +1,34 @@
+{
+  "assembly": "T2T-CHM13v2.0",
+  "assemblyAccession": "GCF_009914755.1",
+  "ucscGenome": "hs1",
+  "chromosomeAccession": "NC_060926.1",
+  "retrievedUtc": "2026-11-24T15:42:09+00:00",
+  "coordinates": "zero-based half-open",
+  "terminal": {
+    "label": "Chromosome end",
+    "chrom": "chr2",
+    "start": 0,
+    "end": 180,
+    "strand": "+",
+    "bases": "TAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACTCCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAACCCTAAC",
+    "sequenceSha256": "89d2939bce116b6301fc57beeaf9cc5929ec3e7f62d6c9c1b9c1775531eb7a6c",
+    "sourceUrl": "https://api.genome.ucsc.edu/getData/sequence?genome=hs1&chrom=chr2&start=0&end=180"
+  },
+  "junction": {
+    "label": "Fusion region",
+    "chrom": "chr2",
+    "start": 114027538,
+    "end": 114027778,
+    "strand": "+",
+    "bases": "GTTGGGGTTGGGGTTGGGGTTGGGGTTAGGGGTAGGGGTAGGGGTAGGGTTAGGGTAAGGGTTAAGGGTTGGGGTTGGGGTTGGGGTTGGGGTTGGGGTTGGGGTTAGGGTTAGGGTTAGCTAAACCTAACCCTAACCCCTAACCCCAACCCCAACCCCAACCCTACCCCTACCCCTACCCCTAACCCCAACCCCCACCCTTAACCCTTAACCCTTACCCTAACCCTAACCCAAACCCTA",
+    "sequenceSha256": "f59c1e7181877db55d29ffb68300c100f7917dea5ab5f9022da99c6b91f1126d",
+    "sourceUrl": "https://api.genome.ucsc.edu/getData/sequence?genome=hs1&chrom=chr2&start=114027538&end=114027778"
+  },
+  "orientationBoundary": 114027658,
+  "papers": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC52649/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC187548/",
+    "https://doi.org/10.1016/j.xgen.2025.101079"
+  ]
+}
